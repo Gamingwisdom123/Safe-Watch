@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Incident | SafeWatch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+    <h1><i class="fa-solid fa-shield-halved"></i> SafeWatch</h1>
+
+    <nav>
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="alerts.html"><i class="fa-solid fa-triangle-exclamation"></i> Alerts</a>
+        <a href="report.html"><i class="fa-solid fa-file-circle-exclamation"></i> Report</a>
+        <a href="tips.html"><i class="fa-solid fa-book-open"></i> Safety Tips</a>
+        <a href="contact.html"><i class="fa-solid fa-address-book"></i> Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>
+        <i class="fa-solid fa-file-circle-exclamation"></i>
+        Report an Incident
+    </h2>
+
+    <p>
+        Help keep your community safe by reporting suspicious activity,
+        hazards, or incidents. All reports should be truthful and as
+        detailed as possible.
+    </p>
+
+</section>
+
+<section class="report-form">
+
+    <h2>Incident Report Form</h2>
+
+    <form id="reportForm">
+
+        <label for="name">
+            <i class="fa-solid fa-user"></i>
+            Full Name
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <label for="email">
+            <i class="fa-solid fa-envelope"></i>
+            Email Address
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="you@example.com"
+            required
+        >
+
+        <label for="phone">
+            <i class="fa-solid fa-phone"></i>
+            Phone Number (Optional)
+        </label>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+        >
+
+        <label for="location">
+            <i class="fa-solid fa-location-dot"></i>
+            Incident Location
+        </label>
+
+        <input
+            type="text"
+            id="location"
+            placeholder="Street, area or landmark"
+            required
+        >
+
+        <label for="incident">
+            <i class="fa-solid fa-list"></i>
+            Incident Type
+        </label>
+
+        <select id="incident" required>
+
+            <option value="">Select an incident type</option>
+
+            <option>Suspicious Activity</option>
+            <option>Burglary</option>
+            <option>Fire</option>
+            <option>Traffic Accident</option>
+            <option>Missing Person</option>
+            <option>Medical Emergency</option>
+            <option>Severe Weather</option>
+            <option>Vandalism</option>
+            <option>Other</option>
+
+        </select>
+
+        <label for="description">
+            <i class="fa-solid fa-pen"></i>
+            Incident Description
+        </label>
+
+        <textarea
+            id="description"
+            rows="6"
+            placeholder="Describe what happened, when it happened, and any important details..."
+            required
+        ></textarea>
+
+        <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            Submit Report
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <p>
+        <i class="fa-solid fa-phone-volume"></i>
+        Emergency: <strong>999</strong>
+
+        <i class="fa-solid fa-shield-halved"></i>
+        SafeWatch © 2026
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
